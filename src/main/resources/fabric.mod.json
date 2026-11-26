@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "krder",
+	"version": "${version}",
+	"name": "krder",
+	"description": "Ghi lại mọi dòng chat/lệnh mà người chơi gõ vào khung chat, lưu kèm giờ vào file krder_chat_log.txt trong thư mục game.",
+	"authors": [
+		"krder"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/krder/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.krder.KrderMod"
+		],
+		"client": [
+			"com.krder.client.KrderModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.14.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
